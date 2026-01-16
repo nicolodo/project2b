@@ -1,4 +1,12 @@
 
+* {
+
+    border-color: brown;
+    border: 20px;
+    background-color: blue;
+}
+
+
 .imgSelectBox {
     display: flexbox;
 }
