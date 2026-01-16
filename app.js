@@ -1,9 +1,10 @@
 
-const imgSelectBox = document.getElementsByClassName('imgSelectBox');
+const imgSelectBox = document.querySelector('.imgSelectBox');
+console.log(imgSelectBox);
 
 images = [
     {
-        src:"./images/kitten.jpg",
+        src:"./images/cat.jpg",
         alt:"It's a cute cat"
     },
     // {
@@ -21,12 +22,13 @@ images = [
 function fillImgSelectBox(images){
     images.forEach(image => {
         // create a new img element
-        newImg = document.createElement('newImg');
-        newImg.src = image.src
-        newImg.alt = image.alt
-        imgSelectBox.(newImg);
+        newImg = document.createElement('img');
+        newImg.src = image.src;
+        newImg.alt = image.alt;
+        console.log(imgSelectBox);
+        imgSelectBox.append(newImg);
     }); 
-}
+};
 
 fillImgSelectBox(images);
 
