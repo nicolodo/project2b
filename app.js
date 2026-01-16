@@ -7,6 +7,14 @@ images = [
         src:"./images/cat.jpg",
         alt:"It's a cute cat"
     },
+    {
+        src:"./images/cat.jpg",
+        alt:"It's a cute cat"
+    },
+    {
+        src:"./images/cat.jpg",
+        alt:"It's a cute cat"
+    },
     // {
     //     src:"./images/badger.jpg",
     //     alt:"look out it's a badger"
