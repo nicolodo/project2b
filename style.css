@@ -2,12 +2,61 @@
 * {
 
     border-color: brown;
-    border: 20px;
-    background-color: blue;
+    /* border: 20px; */
+    /* background-color: blue; */
+    margin: 0px
+}
+
+.bigBgImg {
+    height: 100vh;
+
+    background-color: #008000;
+    /*once background img is set this makes each img take up 50px*/
+    background-size: 50px; }
+
+.imgSelectBox {
+    margin: 5vh 0 0 0; 
+    position: absolute;
+    /* display: fixed; */
+    /* top: 100hv; */
+    /* width: 80vw; */
+    /* height: 5vh; */
+    /* margin: 100px; */
+    height: 15%;
+    width: 100%;
+    display: flex; 
+    /* flex-direction: column; */
+    justify-content: center;
+    gap: 10px;
+    /* background-color: gainsboro;  */
+    /* opacity: 0; */
+}
+
+.imgSelectBox img{
+    flex: 1;
+    /* images will not shrink unless you make them so min-width set to 0 */
+    min-width: 0;
+    max-width: 10%;
+    /* width: 100%; */
+}
+
+@media (max-width: 800px) {
+    .imgSelectBox {
+    margin: 5vh 0 0 0; 
+    position: absolute;
+    height: 15%;
+    width: 100%;
+    display: flex; 
+    bottom: 10rem;
+    justify-content: center;
+    gap: 10px;
+    background-color: blueviolet;
+
+    }
 }
 
 
-.imgSelectBox {
-    display: flexbox;
+*:focus {
+  outline: 5px solid yellow;
 }
 
