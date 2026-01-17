@@ -52,12 +52,9 @@ function fillImgSelectBox(images, imgSelectBox){
 
         });
 
-        // add img to button
-        imgButton = document.createElement('button');  
-        imgButton.append(newImg);
-
-        // add button to div
-        imgSelectBox.append(imgButton);
+        // add img to div
+        
+        imgSelectBox.append(newImg);
 
         // add event listener for clicking on img in selection
         // imgSelectBox.addEventListener("click")

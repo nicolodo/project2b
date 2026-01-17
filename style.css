@@ -35,8 +35,8 @@
 .imgSelectBox img{
     flex: 1;
     /* images will not shrink unless you make them so min-width set to 0 */
-    min-width: 0;
-    max-width: 10%;
+    max-width: 100%;
+    max-height: 100%;
     /* width: 100%; */
 }
 
