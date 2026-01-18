@@ -5,15 +5,15 @@ console.log(imgSelectBox);
 images = [
     {
         src:"./images/cat.jpg",
-        alt:"It's a cute cat1"
+        alt:"Select this cute cat img to set it to the background"
     },
     {
         src:"./images/dog.jpg",
-        alt:"It's a cute dog"
+        alt:"Select this dog img to set to the background"
     },
     {
         src:"./images/squid.jpg",
-        alt:"It's a cute squid"
+        alt:"Select this squid img to set it to the background"
     },
     // {
     //     src:"./images/badger.jpg",
