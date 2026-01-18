@@ -26,6 +26,9 @@ images = [
 ]
 
 
+let currentSelectedImg = 0;
+console.log('lets try and select an image',images[currentSelectedImg]);
+
 
 function fillImgSelectBox(images, imgSelectBox){
     images.forEach(image => {
@@ -43,6 +46,7 @@ function fillImgSelectBox(images, imgSelectBox){
             // event.target.style.borderRight += 10;
             console.log('you clicked', event.target.alt);
 
+
             const bigBgImg = document.querySelector('.bigBgImg');
             console.log(bigBgImg)
             // bigBgImg.style.backgroundColor = "red";
@@ -54,7 +58,10 @@ function fillImgSelectBox(images, imgSelectBox){
 
         // add img to div
         
-        imgSelectBox.append(newImg);
+        const newButton = document.createElement('button');
+        newButton.append(newImg);
+
+        imgSelectBox.append(newButton);
 
         // add event listener for clicking on img in selection
         // imgSelectBox.addEventListener("click")
@@ -73,6 +80,12 @@ fillImgSelectBox(images, imgSelectBox);
 
 // tab keypress listener for the thumbnails
 
+// function getArrowPressEvents(){
+//     const bigBgImg = document.querySelector('.bigBgImg');
+//     const imgSelectBox = document.querySelector('.imgSelectBox');
+
+
+// }
 
 
 
