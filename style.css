@@ -34,10 +34,10 @@
 
 .imgSelectBox img{
     flex: 0 1 0;
-    /* images will not shrink unless you make them so min-width set to 0 */
-    /* min-width: 0; */
-    /* max-height: 100%; */
-    /* width: 100%; */
+    /* images will not shrink unless you make them so min-width set to 0 */ */
+    min-width: 0;
+    max-height: 100%; */
+    width: 100%;
 }
 
 @media (max-width: 800px) {
